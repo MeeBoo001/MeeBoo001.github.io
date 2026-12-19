@@ -10,7 +10,7 @@ redirect_from:
 
 ## About me
 
-I am a PhD candidate at [Heidelberg University](https://www.uni-heidelberg.de/en), working in the ERC-funded ChinaComx project. I hold an M.A. in Digital Humanities from [Uppsala University](https://www.uu.se/en), where I studied with the Anders Wall Full Scholarship, and a B.A. in English Literature from Nanjing University, including an exchange semester at the University of Iceland.
+I am a PhD candidate at [Heidelberg University](https://www.uni-heidelberg.de/en), working in the ERC-funded ChinaComx project. I hold an M.A. in Digital Humanities from [Uppsala University](https://www.uu.se/en), where I studied with the Anders Wall Full Scholarship, and a B.A. in English Literature from [Nanjing University](https://www.nju.edu.cn/en/), including an exchange semester at the [University of Iceland](https://english.hi.is/).
 
 ## Research Interests
 
